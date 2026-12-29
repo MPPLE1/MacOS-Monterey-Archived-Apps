@@ -1,2 +1,2 @@
-a complete archive of every single MacOS Moneterey (project)
+a complete archive of every single MacOS Moneterey apps (project)
 !: still in progress...

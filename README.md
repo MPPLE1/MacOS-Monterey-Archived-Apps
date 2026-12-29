@@ -1,1 +1,2 @@
-an archived version of Stickies pulled from MacOS Moneterey 
+a complete archive of every single MacOS Moneterey (project)
+!: still in progress...
